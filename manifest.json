@@ -5,11 +5,13 @@
   "config": {
     "api_url": {
       "description": "Seerr instance base URL (e.g. http://localhost:5055)",
-      "required": true
+      "required": true,
+      "secret": false
     },
     "jellyfin_username": {
       "description": "Jellyfin or Emby username to sign in with",
-      "required": true
+      "required": true,
+      "secret": false
     },
     "jellyfin_password": {
       "description": "Jellyfin or Emby password to sign in with",
